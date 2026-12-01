@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Join PowerCircle</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="topbar"><a class="logo" href="index.html">ϟ PowerCircle<span>.</span></a><a href="index.html">← Home</a></header>
+<div class="auth-wrap"><div class="auth-card">
+<span class="eyebrow">JOIN THE CIRCLE</span><h1>Create your account</h1><p class="muted">Get connected to your community's energy network.</p>
+<form onsubmit="registerUser(event)">
+<div class="field"><label>Full name</label><input id="name" required placeholder="Enter your full name"></div>
+<div class="field"><label>Email address</label><input id="email" type="email" required placeholder="you@example.com"></div>
+<div class="field"><label>Password</label><input id="password" type="password" minlength="4" required placeholder="Create a password"></div>
+<label style="font-size:12px;font-weight:700">Choose your account type</label>
+<div class="role-choice">
+<label class="role-option"><input type="radio" name="role" value="user" checked> Energy User</label>
+<label class="role-option"><input type="radio" name="role" value="provider"> Energy Provider</label>
+</div>
+<div id="feedback"></div><button class="primary full">Create Account →</button>
+</form>
+<div class="auth-bottom">Already registered? <a href="login.html">Sign in</a></div>
+</div></div>
+<script src="app.js"></script></body></html>

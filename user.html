@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Energy User | PowerCircle</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="app.css"></head>
+<body onload="renderUser()">
+<header class="topbar"><a class="logo" href="index.html">ϟ PowerCircle<span>.</span></a><a href="#" onclick="logout()">Sign out ↗</a></header>
+<main class="container">
+<div class="welcome"><span class="eyebrow">ENERGY USER DASHBOARD</span><h1>Welcome, <span data-user-name></span>!</h1><p class="muted">Find available energy and manage your bookings.</p></div>
+<div class="stats"><div class="stat"><small>Available listings</small><h2 id="availableCount">0</h2></div><div class="stat"><small>My bookings</small><h2 id="bookingCount">0</h2></div><div class="stat"><small>Account status</small><h2 style="font-size:17px">Active</h2></div></div>
+<div class="dashboard-grid">
+<section class="panel"><h2 class="section-title">⚡ Available Energy</h2><div id="listingArea"></div></section>
+<section class="panel"><h2 class="section-title">My Booking History</h2><div id="myBookings"></div></section>
+</div>
+</main><script src="app.js"></script></body></html>

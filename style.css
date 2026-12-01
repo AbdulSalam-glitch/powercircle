@@ -1,0 +1,541 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #173d2d;
+    background: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    height: 82px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 18px rgba(0,0,0,.04);
+}
+
+.logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.logo-icon {
+    background: #168653;
+    color: white;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+}
+
+.dot, .hero h1 span, .section-heading h2 span,
+.benefits-content h2 span {
+    color: #20a568;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar nav a, .login-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: #52645a;
+}
+
+.navbar nav a:hover, .login-link:hover {
+    color: #15935b;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 15px 25px;
+    background: #168653;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .2s;
+    border: 1px solid #168653;
+}
+
+.btn:hover {
+    background: #106b41;
+    transform: translateY(-2px);
+}
+
+.btn-small {
+    padding: 12px 19px;
+}
+
+.btn-outline {
+    color: #17633f;
+    background: transparent;
+    border-color: #b8d5c5;
+}
+
+.btn-outline:hover {
+    color: white;
+    background: #168653;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 610px;
+    padding: 85px 9%;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 60px;
+    background: linear-gradient(120deg, #f4faf6, #ffffff);
+    overflow: hidden;
+}
+
+.eyebrow {
+    color: #168653;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.pulse {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #20a568;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+.hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(39px, 5vw, 61px);
+    line-height: 1.15;
+    letter-spacing: -2.5px;
+    margin: 23px 0;
+    max-width: 620px;
+}
+
+.hero-content > p {
+    color: #687b70;
+    line-height: 1.8;
+    max-width: 510px;
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.hero-note {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 28px;
+    color: #66796d;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.check {
+    color: #168653;
+    font-weight: 900;
+    margin-right: 4px;
+}
+
+.hero-visual {
+    min-height: 420px;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.visual-glow {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: #dff4e7;
+    border-radius: 50%;
+    filter: blur(3px);
+}
+
+.energy-card {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 370px);
+    padding: 29px;
+    border-radius: 20px;
+    color: white;
+    background: linear-gradient(145deg, #174d36, #0c2f22);
+    box-shadow: 0 25px 60px rgba(18,67,44,.24);
+}
+
+.card-top, .card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 9px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.live {
+    color: #a8edc5;
+}
+
+.live i {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #5ee39a;
+    margin-right: 4px;
+}
+
+.energy-symbol {
+    margin-top: 35px;
+    color: #8ae5ad;
+    font-size: 60px;
+}
+
+.energy-card h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 28px;
+    line-height: 1.3;
+    margin: 8px 0;
+}
+
+.energy-card > p {
+    color: #b8d5c5;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.energy-stats {
+    display: flex;
+    gap: 55px;
+    margin: 30px 0 20px;
+}
+
+.energy-stats strong, .energy-stats small {
+    display: block;
+}
+
+.energy-stats strong {
+    font-size: 22px;
+}
+
+.energy-stats small {
+    color: #b8d5c5;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.energy-line {
+    height: 1px;
+    background: #416451;
+    margin-bottom: 18px;
+}
+
+.card-bottom {
+    color: #b8d5c5;
+}
+
+.floating-tag {
+    position: absolute;
+    z-index: 3;
+    background: white;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    box-shadow: 0 10px 30px rgba(0,0,0,.09);
+}
+
+.tag-one {
+    top: 55px;
+    right: -15px;
+}
+
+.tag-two {
+    bottom: 55px;
+    left: -20px;
+}
+
+.trust-strip {
+    padding: 25px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #edf1ed;
+}
+
+.trust-strip p {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #84948a;
+}
+
+.trust-strip div {
+    display: flex;
+    gap: 30px;
+    color: #64776a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.trust-strip span {
+    color: #168653;
+    margin-right: 5px;
+}
+
+.section {
+    padding: 100px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2, .benefits-content h2,
+.cta-section h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 40px;
+    letter-spacing: -1.5px;
+    margin: 17px 0;
+}
+
+.section-heading p, .benefits-content > p {
+    color: #718177;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.step-card {
+    padding: 30px;
+    border: 1px solid #e8eee9;
+    border-radius: 13px;
+    position: relative;
+    transition: .2s;
+}
+
+.step-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.06);
+}
+
+.step-number {
+    color: #a5b8aa;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.step-icon {
+    margin: 28px 0 17px;
+    background: #eaf7ef;
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.step-card h3, .benefit-item h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.step-card p, .benefit-item p {
+    color: #78877d;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.benefits-section {
+    background: #f5faf6;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.benefits-content > p {
+    max-width: 450px;
+    margin-bottom: 27px;
+}
+
+.benefit-item {
+    display: flex;
+    gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid #dfe9e1;
+    align-items: flex-start;
+}
+
+.benefit-item > span {
+    color: #20a568;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.benefit-item div {
+    flex: 1;
+}
+
+.benefit-item b {
+    color: #168653;
+}
+
+.cta-section {
+    text-align: center;
+    padding: 90px 20px;
+    background: #174d36;
+    color: white;
+}
+
+.cta-section .eyebrow {
+    color: #a8edc5;
+}
+
+.cta-section h2 {
+    font-size: 43px;
+}
+
+.cta-section p {
+    color: #c6dfd0;
+    font-size: 14px;
+    margin: 15px 0 27px;
+}
+
+.cta-button {
+    background: white;
+    color: #174d36;
+    border-color: white;
+}
+
+.cta-button:hover {
+    background: #eaf7ef;
+    color: #174d36;
+}
+
+footer {
+    padding: 35px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+footer p, footer > span {
+    color: #7a897f;
+    font-size: 11px;
+}
+
+@media(max-width: 900px) {
+    .navbar { padding: 0 5%; }
+    .navbar nav { gap: 15px; }
+    .hero { padding: 65px 6%; gap: 25px; }
+    .section { padding: 75px 6%; }
+    .benefits-section { gap: 35px; }
+}
+
+@media(max-width: 700px) {
+    .navbar { height: 70px; }
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 25px;
+        flex-direction: column;
+        box-shadow: 0 10px 15px rgba(0,0,0,.06);
+    }
+    .navbar nav.show { display: flex; }
+    .nav-actions { margin-left: auto; margin-right: 15px; gap: 12px; }
+    .login-link { font-size: 12px; }
+    .btn-small { padding: 10px 12px; font-size: 11px; }
+    .menu-toggle { display: block; }
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7% 45px;
+        text-align: center;
+    }
+    .hero h1 { letter-spacing: -1.5px; }
+    .hero-content > p { margin: auto; }
+    .hero-buttons, .hero-note { justify-content: center; }
+    .hero-visual { min-height: 390px; }
+    .tag-one { right: 0; }
+    .tag-two { left: 0; }
+    .trust-strip { flex-direction: column; text-align: center; }
+    .trust-strip div { flex-wrap: wrap; justify-content: center; gap: 15px; }
+    .steps-grid, .benefits-section { grid-template-columns: 1fr; }
+    .section { padding: 70px 7%; }
+    .section-heading h2, .benefits-content h2 { font-size: 32px; }
+    .cta-section h2 { font-size: 35px; }
+    footer { flex-direction: column; text-align: center; }
+}
+
+@media(max-width: 380px) {
+    .nav-actions { gap: 8px; margin-right: 8px; }
+    .logo { font-size: 19px; }
+    .logo-icon { width: 29px; height: 29px; }
+    .energy-card { padding: 22px; }
+    .floating-tag { font-size: 9px; padding: 10px; }
+}

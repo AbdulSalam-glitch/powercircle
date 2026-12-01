@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Provider | PowerCircle</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="app.css"></head>
+<body onload="renderProvider()">
+<header class="topbar"><a class="logo" href="index.html">ϟ PowerCircle<span>.</span></a><a href="#" onclick="logout()">Sign out ↗</a></header>
+<main class="container">
+<div class="welcome"><span class="eyebrow">PROVIDER DASHBOARD</span><h1>Welcome, <span data-user-name></span>!</h1><p class="muted">Share available energy with people in your community.</p></div>
+<div class="stats"><div class="stat"><small>My energy listings</small><h2 id="providerCount">0</h2></div><div class="stat"><small>Booking requests</small><h2 id="providerBookings">0</h2></div><div class="stat"><small>Account status</small><h2 style="font-size:17px">Active</h2></div></div>
+<div class="dashboard-grid">
+<section class="panel"><h2 class="section-title">＋ List Available Energy</h2>
+<form id="energyForm" onsubmit="addEnergy(event)">
+<div class="field"><label>Location</label><input id="location" required placeholder="e.g. Lumley, Freetown"></div>
+<div class="field"><label>Available energy / service</label><input id="energy" required placeholder="e.g. Solar charging - 5 devices"></div>
+<div class="field"><label>Price (Le)</label><input id="price" type="number" min="0" required placeholder="Enter price"></div>
+<div class="field"><label>Available time</label><input id="availability" required placeholder="e.g. 9 AM - 5 PM"></div>
+<div id="feedback"></div><button class="primary full">Publish Energy Listing</button>
+</form>
+</section>
+<section class="panel"><h2 class="section-title">My Published Listings</h2><div id="providerListings"></div></section>
+</div>
+<section class="panel" style="margin-top:20px"><h2 class="section-title">Booking Requests</h2><div id="providerBookingList"></div></section>
+</main><script src="app.js"></script></body></html>
